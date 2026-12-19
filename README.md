@@ -18,6 +18,6 @@ The B2B inquiry form uses Netlify Forms (`name="b2b-inquiry"`).
 - ACN: 680 602 831
 - Registered office: 15 Harmsworth Ave, Wantirna VIC 3152, Australia
 - Email: info@alieverest.com
-- Australia Office WhatsApp / Phone: +61 490 476 619
-- Headquarters Product Sales WhatsApp: +86 138 0337 3007
+- Australia Office WhatsApp: Chat on WhatsApp for Melbourne technical support and Brisbane installation
+- Headquarters WhatsApp: Chat on WhatsApp for product sales
 - Facebook Page: https://www.facebook.com/chinesedripirrigation
